@@ -1,25 +1,29 @@
 # Wick & Wish
 
-A cinematic candle brand experience — dark, macro, gold.
+A cinematic candle brand experience — dark, macro, gold. I directed
+this site the way I would direct a film.
 
 **Live site:** https://wick-and-wish-atelier.vercel.app/
 **First hosted:** 12 December 2026
 
-## What this is
+## What I built
 
-Wick & Wish is a luxury candle atelier site built as a film, not a store page:
-extreme-macro flame, melting wax, gold typography and designed sound.
-The companion cinematic ad was storyboarded across 120 frames before a
-single shot was generated.
+Wick & Wish is a luxury candle atelier presented as cinema, not as a
+store page: extreme-macro flame, melting wax, gold typography and
+designed sound, sequenced so the product is felt before it is read.
 
-## Built with
+The companion cinematic ad follows the same discipline — storyboarded
+across 120 frames, every candle shot in macro as it melts, gold
+titles, a unified grade and designed sound. Story first, generation
+second.
 
-AI-assisted creative development — direction, taste and judgement by Ansh;
-generation and code with AI tools.
+## How I build
 
-## More work
+I direct every build — concept, taste, judgement — and develop with
+AI assistance. Building with AI since June 2026.
+
+## More of my work
 
 - Portfolio: https://ansh-eclipse.vercel.app/
+- BREAKWATER (game): https://ansh-breakwater.leafydot8.chatgpt.site/
 - GitHub: https://github.com/anshissankalp-ux
-
-Building with AI since June 2026.
